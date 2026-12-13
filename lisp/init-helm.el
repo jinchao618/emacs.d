@@ -17,6 +17,21 @@
 (global-unset-key (kbd "C-x c"))
 
 (helm-mode t)
+;; C-x C-d: in Emacs 29, list-directory calls read-file-name with MUSTMATCH =
+;; a function (accept only a directory or a wildcard).  Helm >= 2026-07-26
+;; (commit 04138957 "Handle must-match as a function in *-read-file-name")
+;; enforces it, so selecting a file gives [No match]; older Helm ignored it.
+;; Same command with MUSTMATCH = nil: Helm selection still works, and a
+;; selected file is listed (e.g. "Directory /.../xxx.org").
+(defun my-list-directory (dirname &optional verbose)
+  "Like `list-directory', but also accept a file in the Helm selection."
+  (interactive
+   (list (read-file-name (if current-prefix-arg "List directory (verbose): "
+                           "List directory (brief): ")
+                         nil default-directory nil)
+         current-prefix-arg))
+  (list-directory dirname verbose))
+(global-set-key (kbd "C-x C-d") 'my-list-directory)
 (projectile-mode)
 ;; (setq projectile-indexing-method 'native)
 ;; (setq projectile-indexing-method 'alien)
