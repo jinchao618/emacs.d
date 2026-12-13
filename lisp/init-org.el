@@ -713,8 +713,15 @@ And generate link for selected reference."
   (insert indent)
   (insert "#+Label:\n")
   (insert indent)
+  (insert "#+attr_html: :rules all :frame border\n")
+  (insert indent)
   (insert "#+attr_latex: :align |c|c|l|p{6cm}| :float nil")
   )
+
+;; HTML tables: full grid (all row/column lines + outer frame) for every table,
+;; including old ones without #+attr_html. Org's default is :rules "groups" :frame "hsides".
+(setq org-html-table-default-attributes
+      '(:border "2" :cellspacing "0" :cellpadding "6" :rules "all" :frame "border"))
 
 (defun my-org-insert-file-setting ()
   "Insert org file setting."
