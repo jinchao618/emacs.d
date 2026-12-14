@@ -34,11 +34,10 @@
 ;; Bootstrap config
 
 
-;; Use a per-OS custom file so machine-specific Customize settings
-;; (fonts, etc.) can be committed without conflicting across machines.
-(setq custom-file
-      (locate-user-emacs-file
-       (if *is-a-mac* "custom_macos.el" "custom_linux.el")))
+;; The custom-file holds only auto-maintained Customize state (e.g.
+;; package-selected-packages written by package.el).  It is git-ignored
+;; and never committed; deliberate settings live in code instead.
+(setq custom-file (locate-user-emacs-file "custom.el"))
 (require 'init-utils)
 (require 'init-site-lisp) ;; Must come before elpa, as it may provide package.el
 ;; Calls (package-initialize)
@@ -190,6 +189,13 @@
 ;; Variables configured via the interactive 'customize' interface
 (when (file-exists-p custom-file)
   (load custom-file))
+
+;; Default font.  Kept here as code (version-controlled) rather than in
+;; the auto-maintained, git-ignored custom-file.  Loaded after custom-file
+;; so it takes precedence over any stale face saved there.
+(when *is-a-mac*
+  (set-face-attribute 'default nil
+                      :family "SF Mono" :height 130 :weight 'medium))
 
 ;; Locales (setting them earlier in this file doesn't work in X)
 ;; (require 'init-locales)
