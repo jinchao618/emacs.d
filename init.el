@@ -34,7 +34,11 @@
 ;; Bootstrap config
 
 
-(setq custom-file (locate-user-emacs-file "custom.el"))
+;; Use a per-OS custom file so machine-specific Customize settings
+;; (fonts, etc.) can be committed without conflicting across machines.
+(setq custom-file
+      (locate-user-emacs-file
+       (if *is-a-mac* "custom_macos.el" "custom_linux.el")))
 (require 'init-utils)
 (require 'init-site-lisp) ;; Must come before elpa, as it may provide package.el
 ;; Calls (package-initialize)
