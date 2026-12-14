@@ -1,3 +1,4 @@
+;;; init-company-ycmd.el --- -*- lexical-binding: t; -*-
 (require-package 'company-ycmd)
 
 (require 'company-ycmd)
@@ -23,3 +24,4 @@
 (add-hook 'python-mode-hook 'my-ycmd-common-hook)
 
 (provide 'init-company-ycmd)
+;;; init-company-ycmd.el ends here

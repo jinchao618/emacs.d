@@ -1,3 +1,4 @@
+;;; init-outl-minor.el --- -*- lexical-binding: t; -*-
 ;; init-outlminor-mode.el
 ;; Thu May 23 18:00:04 2013
 
@@ -25,3 +26,4 @@
  (global-set-key "\M-o" cm-map)
 
 (provide 'init-outl-minor)
+;;; init-outl-minor.el ends here

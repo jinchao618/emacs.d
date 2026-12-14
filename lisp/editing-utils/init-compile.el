@@ -1,3 +1,4 @@
+;;; init-compile.el --- -*- lexical-binding: t; -*-
 ;; supply some shortcut for compilation
 
 ;; the compilation commands alist : (FILETYPE COMMAND-LIST)
@@ -33,3 +34,4 @@
      (compilation-read-command compile-command))))
 
 (provide 'init-compile)
+;;; init-compile.el ends here

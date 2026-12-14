@@ -1,4 +1,4 @@
-;;; init-flyspell.el --- Spell check settings
+;;; init-flyspell.el --- Spell check settings  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 ;;----------------------------------------------------------------------------

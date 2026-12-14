@@ -1,3 +1,4 @@
+;;; init-undo-tree.el --- -*- lexical-binding: t; -*-
 (require-package 'undo-tree)
 ;; Enable undo-tree for Evil compatibility
 (global-undo-tree-mode t)

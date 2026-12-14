@@ -1,3 +1,4 @@
+;;; init-themes.el --- -*- lexical-binding: t; -*-
 (require-package 'color-theme-sanityinc-solarized)
 (require-package 'zenburn-theme)
 (require-package 'anti-zenburn-theme)
@@ -37,3 +38,4 @@
 
 
 (provide 'init-themes)
+;;; init-themes.el ends here

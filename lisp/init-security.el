@@ -1,3 +1,4 @@
+;;; init-security.el --- -*- lexical-binding: t; -*-
 
 ;; Security configurations
 ;; To use TLS connection support you need `Gnutls' library
@@ -34,3 +35,4 @@
 ;;  (setup-tls-programs))
 
 (provide 'init-security)
+;;; init-security.el ends here

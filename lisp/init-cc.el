@@ -1,3 +1,4 @@
+;;; init-cc.el --- -*- lexical-binding: t; -*-
 (add-hook 'c-initialization-hook
           (lambda ()
             (define-key c-mode-base-map "\C-m" 'c-context-line-break)))
@@ -49,3 +50,4 @@
 (add-hook 'c++-mode-hook 'my-c-mode-common-hook)
 
 (provide 'init-cc)
+;;; init-cc.el ends here

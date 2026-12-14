@@ -1,3 +1,4 @@
+;;; init-ido.el --- -*- lexical-binding: t; -*-
 ;; enable ido-mode, flexible-matching, virtual-buffer
 (require 'ido)
 (ido-mode t)
@@ -15,3 +16,4 @@
 (global-set-key "\M-x" 'smex)
 
 (provide 'init-ido)
+;;; init-ido.el ends here

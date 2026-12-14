@@ -1,3 +1,4 @@
+;;; init-fonts.el --- -*- lexical-binding: t; -*-
 ;;; Changing font sizes
 
 (require-package 'default-text-scale)
@@ -18,3 +19,4 @@ This is helpful for writeroom-mode, in particular."
 
 
 (provide 'init-fonts)
+;;; init-fonts.el ends here

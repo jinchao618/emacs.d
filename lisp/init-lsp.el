@@ -1,3 +1,4 @@
+;;; init-lsp.el --- -*- lexical-binding: t; -*-
 ;; (require-package 'company-ycmd)
 
 ;; (require 'company-ycmd)
@@ -78,3 +79,4 @@
 ;;       lsp-ui-flycheck-enable t)
 
 (provide 'init-lsp)
+;;; init-lsp.el ends here

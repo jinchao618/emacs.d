@@ -1,3 +1,4 @@
+;;; init-auctex.el --- -*- lexical-binding: t; -*-
 ;; (load "auctex.el" nil t t)
 ;; (load "preview-latex.el" nil t t)
 (require-package 'auctex)
@@ -46,3 +47,4 @@
 (setq reftex-toc-split-windows-fraction 0.3)
 
 (provide 'init-auctex)
+;;; init-auctex.el ends here

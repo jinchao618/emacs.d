@@ -1,3 +1,4 @@
+;;; init-editing-utils.el --- -*- lexical-binding: t; -*-
 (add-to-list 'load-path (expand-file-name "lisp/editing-utils" user-emacs-directory))
 ;; enhanced help mechanism
 ;; (require-package 'help-fns+)

@@ -1,3 +1,4 @@
+;;; init-local.el --- -*- lexical-binding: t; -*-
 ;(setq-default tab-always-indent nil)
 ;(setq-default indent-tabs-mode nil)
 (setq c-default-style "ellemtel"
@@ -8,3 +9,4 @@
               tab-width 2
               indent-tabs-mode nil)
 (provide 'init-local)
+;;; init-local.el ends here

@@ -1,3 +1,4 @@
+;;; init-company-irony.el --- -*- lexical-binding: t; -*-
 (require-package 'company-irony)
 
 (global-company-mode 1)
@@ -23,3 +24,4 @@
 (add-hook 'irony-mode-hook 'my-irony-mode-hook)
 (add-hook 'irony-mode-hook 'irony-cdb-autosetup-compile-options)
 (provide 'init-company-irony)
+;;; init-company-irony.el ends here

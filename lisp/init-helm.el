@@ -1,4 +1,4 @@
-;;; package --- Summary:
+;;; package --- Summary:  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 (require-package 'helm)
@@ -160,3 +160,4 @@
                       :foreground "orange"
                       :weight 'bold))
 (provide 'init-helm)
+;;; init-helm.el ends here

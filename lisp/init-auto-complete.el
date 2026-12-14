@@ -1,3 +1,4 @@
+;;; init-auto-complete.el --- -*- lexical-binding: t; -*-
 ;; should be loaded after yasnippet
 (require-package 'fuzzy)
 (require-package 'popup)
@@ -44,3 +45,4 @@
 (require 'init-ac-source)
 
 (provide 'init-auto-complete)
+;;; init-auto-complete.el ends here

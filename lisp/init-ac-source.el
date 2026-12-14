@@ -1,3 +1,4 @@
+;;; init-ac-source.el --- -*- lexical-binding: t; -*-
 ;; add ac-sources for latex mode
 (require-package 'ac-math)
 (require 'ac-math)
@@ -32,3 +33,4 @@
 ;; (add-hook 'c-mode-common-hook 'my-ac-cc-mode-setup)
 
 (provide 'init-ac-source)
+;;; init-ac-source.el ends here

@@ -1,3 +1,4 @@
+;;; init-yasnippet.el --- -*- lexical-binding: t; -*-
 (require-package 'yasnippet)
 (require 'yasnippet)
 ;; make Ctrl-c k the only trigger key for yas
@@ -11,3 +12,4 @@
 
 
 
+;;; init-yasnippet.el ends here

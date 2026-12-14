@@ -1,3 +1,4 @@
+;;; init-dap.el --- -*- lexical-binding: t; -*-
 (require-package 'dap-mode)
 
 (dap-ui-mode 1)
@@ -12,3 +13,4 @@
 (require 'dap-python)
 
 (provide 'init-dap)
+;;; init-dap.el ends here

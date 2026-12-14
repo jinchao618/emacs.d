@@ -1,4 +1,4 @@
-;;; init-plantuml.el  ---- plantuml
+;;; init-plantuml.el  ---- plantuml  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 
